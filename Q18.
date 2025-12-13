@@ -1,0 +1,19 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        int n = sc.nextInt();
+        int absN = Math.abs(n);
+        if(absN >= 0 && absN <= 9) {
+            System.out.println("Single-digit number");
+        } else if(absN >= 10 && absN <= 99) {
+            System.out.println("Two-digit number");
+        } else if(absN >= 100 && absN <= 999) {
+            System.out.println("Three-digit number");
+        } else {
+            System.out.println("Number has more than three digits");
+        }
+        sc.close();
+    }
+}
